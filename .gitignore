@@ -1,0 +1,10 @@
+ho-so/
+ho-so-*/
+*.pdf
+*dkkd*
+*DKKD*
+*can-cuoc*
+*giay-to*
+.env
+.env.*
+__pycache__/
