@@ -9,7 +9,7 @@ Tác giả: **Lê Trung Dũng** (GitHub: letrungdung224), viết cùng Muse.
 ## Trong kho có gì
 - `SKILL.md` — quy trình 7 bước cho trợ lý AI đọc và làm theo.
 - `templates/` — 8 mẫu chính sách tiếng Việt tự viết, có chỗ trống dạng `{{...}}` để điền, cộng quy chế phát trực tiếp bán hàng, biến thể sản phẩm số/dịch vụ/khóa học, mẫu chân trang HTML, mẫu nội dung dán vào cổng.
-- `references/` — phân loại thủ tục, đọc giấy đăng ký kinh doanh, triển khai và xác minh web thật, hướng dẫn nộp và mốc thời hạn.
+- `references/` — phân loại thủ tục, đọc giấy đăng ký kinh doanh, triển khai và xác minh web thật, hướng dẫn nộp và mốc thời hạn, câu hỏi thường gặp song ngữ, lỗi thường gặp khiến hồ sơ bị trả, duy trì sau duyệt, thuật ngữ Anh–Việt.
 - `scripts/kiem-tra-website.py` — mã Python 3 (chỉ dùng thư viện chuẩn, tức phần có sẵn trong Python) kiểm tra 8 trang chính sách và chân trang trên một địa chỉ web thật, báo đạt/thiếu.
 - `scripts/xuat-ho-so.py` — mã Python 3 chỉ dùng thư viện chuẩn, xuất bảng thông tin kê khai và các file HTML sẵn in thành PDF đúng thứ tự hồ sơ.
 
@@ -76,6 +76,8 @@ Author: **Lê Trung Dũng** (GitHub: letrungdung224), written with Muse.
 ## What's inside
 - `SKILL.md` — a 7-step workflow for an AI assistant to follow (in Vietnamese).
 - `templates/` — 8 original Vietnamese policy templates with `{{...}}` placeholders, plus a livestream-selling rules template.
+- `references/` — filing classification, reading a business registration, live-site verification, filing steps and deadlines, a bilingual FAQ, common rejection reasons, post-approval maintenance, and English–Vietnamese terminology.
+- `CHANGELOG.md` — what changed in each public update.
 - `scripts/kiem-tra-website.py` — a Python 3 standard-library-only checker for the 8 policy pages and footer on a live website.
 - `scripts/xuat-ho-so.py` — a Python 3 standard-library-only exporter that turns filled policy files into a numbered, print-ready HTML dossier with a declaration sheet.
 
