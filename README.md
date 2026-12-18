@@ -1,4 +1,13 @@
+![Chuẩn Bộ Công Thương cho website Việt Nam — bản cơ bản miễn phí](assets/cover.svg)
+
+![License](https://img.shields.io/badge/license-CC%20BY%204.0-blue) ![GitHub stars](https://img.shields.io/github/stars/letrungdung224/bo-cong-thuong-website?style=flat) ![Author](https://img.shields.io/badge/author-L%C3%AA%20Trung%20D%C5%A9ng-teal)
+
+[EnterFun — www.enterfun.app](https://www.enterfun.app) · [GitHub @letrungdung224](https://github.com/letrungdung224) · [Bản nâng cao trên Agensi / Enhanced edition on Agensi](https://www.agensi.io/skills/vietnam-moit-website-compliance-enhanced-edition) · [Báo lỗi / Report a bug](https://github.com/letrungdung224/bo-cong-thuong-website/issues/new/choose) · [Đóng góp / Contributing](CONTRIBUTING.md)
+
 # Chuẩn Bộ Công Thương cho website — bo-cong-thuong-website
+
+
+![7 bước chuẩn bị hồ sơ / 7 steps](assets/demo.svg)
 
 Bộ quy trình, mẫu chính sách và mã kiểm tra giúp một website bán hàng hoặc dịch vụ ở Việt Nam chuẩn bị hồ sơ thông báo hoặc đăng ký thương mại điện tử với Bộ Công Thương qua cổng online.gov.vn.
 
@@ -97,3 +106,22 @@ python3 scripts/xuat-ho-so.py policy-folder ho-so
 CC BY 4.0: free to use, modify, and share, including commercially, with attribution “bo-cong-thuong-website by Lê Trung Dũng”. See `LICENSE`.
 
 The idea of packaging this workflow as an AI-agent skill was inspired by the public repository [phannho1232/bct-compliance](https://github.com/phannho1232/bct-compliance) by Phan Đức Nho (CC BY 4.0). All templates and code in this repository are original work by the author; no code or templates were copied from that repository.
+
+## Bản nâng cao / Enhanced edition
+
+Kho này là **bản cơ bản miễn phí** (CC BY 4.0). **Bản nâng cao** — dành cho người muốn bộ đầy đủ hơn để dùng ngay cho công việc — được bán trên Agensi với giá **19 USD**:
+
+👉 **[Vietnam MoIT Website Compliance — Enhanced Edition trên Agensi](https://www.agensi.io/skills/vietnam-moit-website-compliance-enhanced-edition)**
+
+This repository is the **free basic edition** (CC BY 4.0). The **enhanced edition**, for people who want the fuller package ready for client work, is sold on Agensi for **19 USD** at the link above. The enhanced edition is not published in this repository.
+
+---
+
+## Dự án khác của Lê Trung Dũng / More by Lê Trung Dũng
+
+- [AI Engineering 30 Days](https://github.com/letrungdung224/ai-engineering-30-days) — lộ trình 30 ngày, 20 giai đoạn, 523 bài khung về AI Agent, MCP, kiểm định và triển khai. / A 30-day roadmap, 20 phases, 523 lesson outlines on AI agents, MCP, evaluation and deployment.
+- [Chuẩn Bộ Công Thương cho website](https://github.com/letrungdung224/bo-cong-thuong-website) — quy trình, 8 mẫu chính sách và mã kiểm tra hồ sơ online.gov.vn (bản cơ bản miễn phí). / Workflow, 8 policy templates and checker scripts for online.gov.vn filings (free basic edition).
+- [EasySend](https://github.com/letrungdung224/easysend) — gửi chữ, ảnh, file giữa máy tính và điện thoại qua mã QR. / Send text, images and files between computer and phone via QR.
+- [VietQR Generator](https://github.com/letrungdung224/vietqr-generator) · [Bỏ dấu tiếng Việt & tạo slug](https://github.com/letrungdung224/bo-dau-tieng-viet) · [Đọc số thành chữ](https://github.com/letrungdung224/doc-so-thanh-chu)
+- Công cụ dùng ngay trên trình duyệt / Browser tools you can use right away: [EnterFun — www.enterfun.app](https://www.enterfun.app)
+- GitHub: [@letrungdung224](https://github.com/letrungdung224)
